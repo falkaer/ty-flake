@@ -14,31 +14,31 @@
       system:
       let
         pkgs = nixpkgs.legacyPackages.${system};
-        version = "0.0.113";
+        version = "0.0.114";
 
         x86_64-linux = pkgs.fetchurl {
           url = "https://github.com/astral-sh/ty/releases/download/${version}/ty-x86_64-unknown-linux-gnu.tar.gz";
-          hash = "sha256-q4kPz63SRBDchhksXYPOkzb/CsJLsGqI+dJ5xAntdVc=";
+          hash = "sha256-BXqzdJU7s3CEIcawzzCH5Ay7bCJNb/25/ozOVmWQ6KQ=";
         };
 
         i686-linux = pkgs.fetchurl {
           url = "https://github.com/astral-sh/ty/releases/download/${version}/ty-i686-unknown-linux-gnu.tar.gz";
-          hash = "sha256-aSvpVrhcGdSkrUAOFNj06CN1N+n1YUweymATDF39J/c=";
+          hash = "sha256-U3lXoUQnT+Q1A+TYeJTol7HwTrEUmlVIxLrkDjfKVNk=";
         };
 
         aarch64-linux = pkgs.fetchurl {
           url = "https://github.com/astral-sh/ty/releases/download/${version}/ty-aarch64-unknown-linux-gnu.tar.gz";
-          hash = "sha256-krzwitSHlMV2LN3GylgvpnVzY6QPTLmIAZtJ2FQV0SE=";
+          hash = "sha256-NnIkUCKLS6gShxGhuSWJHem5fO5l7qAV/SJ+E5Rg3c0=";
         };
 
         x86_64-darwin = pkgs.fetchurl {
           url = "https://github.com/astral-sh/ty/releases/download/${version}/ty-x86_64-apple-darwin.tar.gz";
-          hash = "sha256-L57rN30pYu/zxmYW3UZhDKr+TA8rppzyneSrfPPUoQg=";
+          hash = "sha256-7bn7qLMBzwRB9ShMvZiIXhZQKMapffutMrtOe2z0MS4=";
         };
 
         aarch64-darwin = pkgs.fetchurl {
           url = "https://github.com/astral-sh/ty/releases/download/${version}/ty-aarch64-apple-darwin.tar.gz";
-          hash = "sha256-IJo6dCqM+KAtWDb5nI4PAMhGWvoHIcAa9M7PPtCAIkg=";
+          hash = "sha256-xM9SVFCxh/rQkJPyHGnWVlbWn9Mt9aPLDkk+iFD69e4=";
         };
       in
       {
